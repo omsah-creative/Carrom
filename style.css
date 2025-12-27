@@ -1,0 +1,22 @@
+body {
+  background: #1b1b1b;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 10px;
+}
+
+canvas {
+  background: #deb887;
+  border: 10px solid #5a3e2b;
+  display: block;
+  margin: 0 auto;
+}
+
+.controls {
+  margin-top: 10px;
+  font-size: 14px;
+}
